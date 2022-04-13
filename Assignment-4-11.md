@@ -26,3 +26,4 @@ Concepts Learned in Jenkins:
  - Creating users
  - Setting permissions using project matrix
  - Installing plugins
+ - Managing and Assigning Roles
