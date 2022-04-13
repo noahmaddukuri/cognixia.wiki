@@ -25,3 +25,4 @@ Concepts Learned in Jenkins:
  - Downstreams and Upstreams
  - Creating users
  - Setting permissions using project matrix
+ - Installing plugins
