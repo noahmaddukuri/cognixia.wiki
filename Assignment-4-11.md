@@ -19,9 +19,9 @@ Steps to complete: In the command line, navigate to an existing repo -> run git 
 Git fetch is used to see if there are any changes in the remote repo, but it does not merge them into the local repo, where git pull checks if there are any changes in the remote repo and merges those changes to the local repo.
 
 Concepts Learned in Jenkins:
-Setting parameters
-Setting restrictions where the project can be run using labels
-Integrating with Github using webhooks
-Downstreams and Upstreams
-Creating users
-Setting permissions using project matrix
+ - Setting parameters
+ - Setting restrictions where the project can be run using labels
+ - Integrating with Github using webhooks
+ - Downstreams and Upstreams
+ - Creating users
+ - Setting permissions using project matrix
